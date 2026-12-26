@@ -1,0 +1,6 @@
+{
+  "uuid": "clipshot@local",
+  "name": "ClipShot",
+  "description": "Shares the clipboard with your phone through the ClipShot service.",
+  "shell-version": ["50"]
+}

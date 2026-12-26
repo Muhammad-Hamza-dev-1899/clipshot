@@ -1,0 +1,14 @@
+<resources>
+    <color name="page">#F2F4F3</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="text">#14201B</color>
+    <color name="faint">#55625C</color>
+    <color name="line">#DDE3E0</color>
+    <color name="primary">#0B6B4F</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="good">#D5EFE4</color>
+    <color name="on_good">#06382A</color>
+    <color name="alert">#FFE3B8</color>
+    <color name="on_alert">#4A2E00</color>
+    <color name="icon_back">#D5EFE4</color>
+</resources>

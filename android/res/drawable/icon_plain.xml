@@ -1,0 +1,9 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android" android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- For launchers that give all icons one colour. -->
+    <group android:scaleX="0.5" android:scaleY="0.5" android:translateX="23" android:translateY="19.5">
+        <path android:strokeColor="#FF000000" android:strokeWidth="7" android:strokeLineJoin="round" android:strokeLineCap="round"
+            android:pathData="M66,86H16V32a6,6 0 0 1 6,-6h72a6,6 0 0 1 6,6M6,97h60M31,58h24M46,47l11,11l-11,11" />
+        <path android:fillColor="#FF000000" android:pathData="M85,42h24a9,9 0 0 1 9,9v56a9,9 0 0 1 -9,9h-24a9,9 0 0 1 -9,-9v-56a9,9 0 0 1 9,-9z" />
+    </group>
+</vector>

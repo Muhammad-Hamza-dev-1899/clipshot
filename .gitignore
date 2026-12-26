@@ -1,0 +1,13 @@
+.tools/
+android/out/
+# Whoever has this key can publish updates that phones accept as ClipShot. Keep a backup somewhere safe.
+android/signing.jks
+*.idsig
+__pycache__/
+node_modules/
+.wrangler/
+
+# Editors and tools
+.claude/
+.idea/
+.vscode/

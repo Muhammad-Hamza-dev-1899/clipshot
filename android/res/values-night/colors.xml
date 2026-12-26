@@ -1,0 +1,13 @@
+<resources>
+    <color name="page">#0E1412</color>
+    <color name="surface">#18201D</color>
+    <color name="text">#E4EBE7</color>
+    <color name="faint">#9FAEA7</color>
+    <color name="line">#2A3531</color>
+    <color name="primary">#7FDDBB</color>
+    <color name="on_primary">#00382A</color>
+    <color name="good">#12392D</color>
+    <color name="on_good">#C9F5E3</color>
+    <color name="alert">#4B3613</color>
+    <color name="on_alert">#FFE1B3</color>
+</resources>
